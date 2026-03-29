@@ -1,0 +1,7 @@
+{
+    "inbox_dir": "Dummy_Inbox",
+    "output_dir": "Organized_Files",
+    "categories": ["Finance", "Technology", "Healthcare", "Personal", "Unknown"],
+    "model": "llama3",
+    "ollama_host": "http://host.docker.internal:11434"
+}

@@ -1,0 +1,12 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Project specific generated folders
+Dummy_Inbox/
+Organized_Files/
+
+# OS generated files
+.DS_Store
+Thumbs.db
