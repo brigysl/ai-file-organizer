@@ -1,0 +1,1 @@
+Generative Artificial Intelligence encompasses technologies that create new content—such as text, images, and audio—by learning patterns from training data, driven by advancements in deep learning and transformer architectures, while also facing challenges like misinformation and high computational demands.
