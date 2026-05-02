@@ -1,0 +1,1 @@
+Generative Artificial Intelligence involves technologies that create new content by learning patterns from training data, driven by advancements in deep learning, particularly transformer architectures, but it also faces challenges like generating incorrect information and requiring substantial computational resources.
