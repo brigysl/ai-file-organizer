@@ -69,3 +69,9 @@ You can override the configuration on the fly using CLI arguments:
 ```bash
 python main.py --model mistral --input ./Unsorted_Docs --output ./Clean_Archive
 ```
+
+## Phase 2: LangChain Integration
+This project was later expanded to replace raw API calls with the LangChain framework, demonstrating advanced agentic capabilities:
+* **LCEL (LangChain Expression Language):** Cleanly piping prompts into LLMs (`langchain_agent.py`).
+* **Output Parsing:** Using Pydantic to force the LLM to extract unstructured bioprocessing reports into strict Python data types like floats and dictionaries (`parser_agent.py`).
+* **Stateful Memory:** Implementing `RunnableWithMessageHistory` to give the AI continuous conversational context in the terminal (`memory_agent.py`).
